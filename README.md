@@ -49,3 +49,11 @@ I'm continuously adding new solutions as I solve more LeetCode problems.
 - LeetCode: [Add your LeetCode profile link here]
 
 **Consistency is the key to improvement! 💻🔥**
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/Omk-cell/LeetCode-Solutions/tree/master/0009-palindrome-number) |
+<!---LeetCode Topics End-->
